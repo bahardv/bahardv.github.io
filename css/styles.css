@@ -489,6 +489,7 @@ nav a.brand:hover {
 }
 
 .container p a.prof {
+    white-space: nowrap;        /* keep each name on one line */
     color: var(--accent-people);
     font-weight: bold;
     text-decoration: none;
