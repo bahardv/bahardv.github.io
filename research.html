@@ -7,6 +7,7 @@
     <title>Research | Bahar D Viniche</title>
     <meta name="description" content="Research by Bahar D Viniche on operations research and optimization for technology-enabled logistics and mobility: mobile AED networks, drone-assisted and autonomous-vehicle last-mile delivery, and equitable territory planning.">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 </head>
@@ -14,7 +15,7 @@
 
 <nav>
     <a href="index.html" class="brand">Bahar Viniche</a>
-    <a href="index.html">Home</a>
+    <a href="index.html">About Me</a>
     <div class="dropdown">
         <a href="research.html" class="dropbtn active">Research</a>
         <div class="dropdown-content">
@@ -33,9 +34,9 @@
 <!--
     Entry template:
     <article class="paper">
-        <h2 class="paper-title">TITLE</h2>
+        <h2 class="paper-title"><a href="LINK" target="_blank">TITLE</a></h2>
         <p class="paper-meta"><span class="status">STATUS</span>, with <a href="">Coauthor</a> and <a href="">Coauthor</a></p>
-        <p class="paper-links"><a href="" target="_blank">Preprint (SSRN)</a></p>
+        (for a published paper: <span class="status published">Published, <span class="journal">JOURNAL</span>, YEAR</span>)
         <details class="paper-abstract"><summary>Abstract</summary><p>TEXT</p></details>
     </article>
 -->
@@ -43,41 +44,15 @@
     <div class="text-content">
         <h1>Papers</h1>
 
-        <!-- ---------- 1. AED (postdoc) ---------- -->
-        <article class="paper">
-            <h2 class="paper-title">Let AEDs Move: Urban Mobility Enhanced Defibrillator Deployment</h2>
-            <p class="paper-meta">
-                <span class="status">Working paper</span>, with
-                <a href="https://sites.google.com/site/thushengliu/home" target="_blank">Sheng Liu</a> and
-                <a href="https://ddoor.ca/nooshin.html" target="_blank">Nooshin Salari</a>
-            </p>
-            <p class="paper-links">
-                <a href="https://arxiv.org/abs/2608.23810" target="_blank">Technical Report (arXiv)</a>
-            </p>
-            <details class="paper-abstract">
-                <summary>Abstract</summary>
-                <p>
-                    Timely access to automated external defibrillators (AEDs) remains a major limitation of public-access defibrillation systems because stationary AED networks cannot adapt to spatial and temporal variation in out-of-hospital cardiac arrest (OHCA) demand. 
-                    We study a platform-enabled mobile AED model in which AEDs are carried by existing urban ride-hailing fleets that can be dispatched to OHCA locations. Rather than assuming additional AED capacity, we hold the total AED supply fixed and compare alternative allocations between stationary and mobile deployment, including hybrid policies that retain both forms of coverage. 
-                    Our analysis leverages real-world urban data from New York City and Toronto, integrating georeferenced public AED inventories, EMS-reported OHCA incident data, and ride-hailing mobility data. 
-                    The results show that mobile AEDs can substantially improve both response times and reliability, but the benefits depend on how AED capacity is divided between stationary and mobile deployment. 
-                    In New York City, average response-time gains exceed 2.5 minutes and peak when approximately 55–70\% of AED capacity is mobile; beyond this range, both gains and reliability decline as stationary coverage is reduced. 
-                    In Toronto, average gains approach 4 minutes and then plateau as the system moves toward a fully mobile configuration. These contrasting patterns show that mobile AEDs can materially improve access, but the best stationary–mobile mix must be tailored to local coverage and mobility conditions.
-                </p>
-            </details>
-        </article>
 
         <!-- ---------- 4. TR-C published ---------- -->
         <article class="paper">
-            <h2 class="paper-title">Parametric Design of Time-Sensitive Routing with Recipient-Dependent Contributions</h2>
+            <h2 class="paper-title"><a href="https://www.sciencedirect.com/science/article/pii/S0968090X25002104" target="_blank">Parametric Design of Time-Sensitive Routing with Recipient-Dependent Contributions</a></h2>
             <p class="paper-meta">
-                <span class="status published">Published, Transportation Research Part C: Emerging Technologies, 2025</span>, with
+                <span class="status published">Published, <span class="journal">Transportation Research Part C: Emerging Technologies</span>, 2025</span>, with
                 <a href="https://discover.research.utoronto.ca/10004-opher-baron" target="_blank">Opher Baron</a>,
                 <a href="https://discover.research.utoronto.ca/12113-oded-berman" target="_blank">Oded Berman</a> and
                 <a href="https://lassonde.yorku.ca/users/mehdi-nourinejad" target="_blank">Mehdi Nourinejad</a>
-            </p>
-            <p class="paper-links">
-                <a href="https://www.sciencedirect.com/science/article/pii/S0968090X25002104" target="_blank">Transportation Research Part C: Emerging Technologies</a>
             </p>
             <details class="paper-abstract">
                 <summary>Abstract</summary>
@@ -103,17 +78,35 @@
             </details>
         </article>
 
+                <!-- ---------- 1. AED (postdoc) ---------- -->
+        <article class="paper">
+            <h2 class="paper-title"><a href="https://arxiv.org/abs/2608.23810" target="_blank">Let AEDs Move: Urban Mobility Enhanced Defibrillator Deployment</a></h2>
+            <p class="paper-meta">
+                <span class="status">Ready for submission to <span class="journal">Nature Cities</span></span>, with
+                <a href="https://sites.google.com/site/thushengliu/home" target="_blank">Sheng Liu</a> and
+                <a href="https://ddoor.ca/nooshin.html" target="_blank">Nooshin Salari</a>
+            </p>
+            <details class="paper-abstract">
+                <summary>Abstract</summary>
+                <p>
+                    Timely access to automated external defibrillators (AEDs) remains a major limitation of public-access defibrillation systems because stationary AED networks cannot adapt to spatial and temporal variation in out-of-hospital cardiac arrest (OHCA) demand. 
+                    We study a platform-enabled mobile AED model in which AEDs are carried by existing urban ride-hailing fleets that can be dispatched to OHCA locations. Rather than assuming additional AED capacity, we hold the total AED supply fixed and compare alternative allocations between stationary and mobile deployment, including hybrid policies that retain both forms of coverage. 
+                    Our analysis leverages real-world urban data from New York City and Toronto, integrating georeferenced public AED inventories, EMS-reported OHCA incident data, and ride-hailing mobility data. 
+                    The results show that mobile AEDs can substantially improve both response times and reliability, but the benefits depend on how AED capacity is divided between stationary and mobile deployment. 
+                    In New York City, average response-time gains exceed 2.5 minutes and peak when approximately 55–70\% of AED capacity is mobile; beyond this range, both gains and reliability decline as stationary coverage is reduced. 
+                    In Toronto, average gains approach 4 minutes and then plateau as the system moves toward a fully mobile configuration. These contrasting patterns show that mobile AEDs can materially improve access, but the best stationary–mobile mix must be tailored to local coverage and mobility conditions.
+                </p>
+            </details>
+        </article>
+
         <!-- ---------- 2. Drone paper ---------- -->
         <article class="paper">
-            <h2 class="paper-title">Tactical Routing and Fleet Planning in Drone-Assisted Last-Mile Delivery</h2>
+            <h2 class="paper-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5117161" target="_blank">Tactical Routing and Fleet Planning in Drone-Assisted Last-Mile Delivery</a></h2>
             <p class="paper-meta">
-                <span class="status">Under review</span>, with
+                <span class="status">Ready for submission to <span class="journal">Manufacturing &amp; Service Operations Management</span></span>, with
                 <a href="https://discover.research.utoronto.ca/10004-opher-baron" target="_blank">Opher Baron</a>,
                 <a href="https://discover.research.utoronto.ca/12113-oded-berman" target="_blank">Oded Berman</a> and
                 <a href="https://lassonde.yorku.ca/users/mehdi-nourinejad" target="_blank">Mehdi Nourinejad</a>
-            </p>
-            <p class="paper-links">
-                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5117161" target="_blank">Preprint (SSRN)</a>
             </p>
             <details class="paper-abstract">
                 <summary>Abstract</summary>
@@ -150,15 +143,12 @@
 
         <!-- ---------- 3. AV paper ---------- -->
         <article class="paper">
-            <h2 class="paper-title">Recipient-Dependent Last-Mile Delivery Routing with Autonomous Vehicle Applications</h2>
+            <h2 class="paper-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4617827" target="_blank">Recipient-Dependent Last-Mile Delivery Routing with Autonomous Vehicle Applications</a></h2>
             <p class="paper-meta">
-                <span class="status">Under review</span>, with
+                <span class="status">Under review at <span class="journal">Transportation Research Part E: Logistics and Transportation Review</span></span>, with
                 <a href="https://lassonde.yorku.ca/users/mehdi-nourinejad" target="_blank">Mehdi Nourinejad</a>,
                 <a href="https://discover.research.utoronto.ca/10004-opher-baron" target="_blank">Opher Baron</a> and
                 <a href="https://discover.research.utoronto.ca/12113-oded-berman" target="_blank">Oded Berman</a>
-            </p>
-            <p class="paper-links">
-                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4617827" target="_blank">Preprint (SSRN)</a>
             </p>
             <details class="paper-abstract">
                 <summary>Abstract</summary>
@@ -347,21 +337,14 @@
     </div>
 </section>
 
-<!-- ===================== Contact ===================== -->
-<section class="container contact-section">
-    <h2>Contact me at:</h2>
-    <div class="icon-row">
-        <a href="https://www.linkedin.com/in/bahar-d-viniche-b001b159/" target="_blank" aria-label="LinkedIn">
-            <i class="fab fa-linkedin" style="font-size: 45px;"></i>
-        </a>
-        <a href="mailto:bahar.viniche@rotman.utoronto.ca" aria-label="Email">
-            <i class="fas fa-envelope" style="font-size: 60px;"></i>
-        </a>
-        <a href="https://scholar.google.com/citations?user=HLSPJqgAAAAJ&hl=en" target="_blank" aria-label="Google Scholar">
-            <i class="fas fa-graduation-cap" style="font-size: 45px;"></i>
-        </a>
+<!-- ===================== Footer links ===================== -->
+<footer class="site-footer">
+    <div class="profile-links">
+        <a href="https://scholar.google.com/citations?user=HLSPJqgAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i>Google Scholar</a>
+        <a href="https://www.linkedin.com/in/bahar-d-viniche-b001b159/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i>LinkedIn</a>
+        <a href="mailto:bahar.viniche@rotman.utoronto.ca" aria-label="Email"><i class="fas fa-envelope"></i>bahar.viniche@rotman.utoronto.ca</a>
     </div>
-</section>
+</footer>
 
 </body>
 </html>

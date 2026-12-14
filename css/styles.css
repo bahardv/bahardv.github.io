@@ -5,7 +5,9 @@ body {
 
 header {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
     padding-left: 220px;
     padding-top: 20px;
 }
@@ -478,4 +480,152 @@ nav a.brand {
 
 nav a.brand:hover {
     color: #1f1f1f;
+}
+
+/* ============ Accent colours ============ */
+:root {
+    --accent-people: #2952b3;   /* royal blue: professors, Course Instructor, committees, journals */
+    --accent-award:  #0f8378;   /* teal: awards */
+}
+
+.container p a.prof {
+    color: var(--accent-people);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.container p a.prof:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--accent-people);
+}
+
+.container p a.award {
+    color: var(--accent-award);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.container p a.award:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--accent-award);
+}
+
+/* ============ Teaching page: lighter, smaller ============ */
+.light-page .role-heading {
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 600;
+    color: #2b2b2b;
+    margin: 6px 0 6px 0;
+}
+
+.light-page .role-heading.instructor-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--accent-people);
+}
+
+.light-page .role-org {
+    font-size: 17px;
+    font-weight: normal;
+    font-style: italic;
+    color: #555;
+    margin: 0 0 8px 0;
+}
+
+.light-page .course-list {
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+.light-page .course-list ul {
+    font-size: 16px;
+}
+
+.light-page .course-list ul ul {
+    font-size: 15px;
+}
+
+.light-page .course-title {
+    font-weight: normal;
+}
+
+.light-page .program-title {
+    font-weight: normal;
+    font-style: italic;
+}
+
+.light-page .award-note {
+    font-size: 17px !important;
+    font-weight: bold;
+    color: var(--accent-award);
+    margin: 0 0 10px 0;
+}
+
+.award-text {
+    color: var(--accent-award);
+    font-weight: 600;
+}
+
+/* ============ Profile links (About header + footer) ============ */
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 26px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.03em;
+}
+
+.profile-links a {
+    color: #2b2b2b;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.profile-links a i {
+    font-size: 17px;
+    margin-right: 7px;
+    vertical-align: -2px;
+}
+
+.profile-links a:hover {
+    color: var(--accent-people);
+}
+
+.site-footer {
+    border-top: 1px solid #e4e4e4;
+    margin: 40px auto 0 auto;
+    padding: 22px 0 30px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.people-text {
+    color: var(--accent-people);
+    font-weight: 600;
+}
+
+/* ============ Research: linked italic titles, blue journal names ============ */
+.paper-title {
+    font-weight: normal;
+    font-style: italic;
+    font-size: 22px;
+}
+
+.paper-title a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: #c8c8c8;
+    text-underline-offset: 4px;
+    transition: color 0.3s, text-decoration-color 0.3s;
+}
+
+.paper-title a:hover {
+    color: var(--accent-people);
+    text-decoration-color: var(--accent-people);
+}
+
+.paper-meta .journal {
+    color: var(--accent-people);
 }
